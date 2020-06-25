@@ -1,1 +1,0 @@
-`Mantenha esta lista ordenada alfabeticamente`
